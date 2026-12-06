@@ -25,4 +25,4 @@
 Ready to enhance your gameplay? You can download the latest version and access all updates directly from the official releases page.
 
 ➡️ **[Download from Releases](../../releases)**
-                                 
+                                  
